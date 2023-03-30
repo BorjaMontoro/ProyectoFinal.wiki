@@ -8,4 +8,6 @@ La tabla Servicios tiene los campos id (identificador único), idAnuncio (clave 
 
 Las tablas HorarioLunes, HorarioMartes, HorarioMiercoles, HorarioJueves, HorarioViernes, HorarioSabado y HorarioDomingo tienen los campos id (identificador único), idAnuncio (clave foránea que referencia al anuncio al que pertenece el horario), horaInicio y horaFin.
 
+![Diagrama base de datos](https://user-images.githubusercontent.com/95937006/228921833-6dd801a9-c15e-48db-90b7-5f984de4d28a.jpg)
+
 La estructura de estas tablas permite registrar información detallada sobre los usuarios, los anuncios y los servicios que ofrecen las distintas empresas, así como los horarios que tienen las diferentes empresas. También se establecen relaciones entre las tablas mediante claves foráneas, lo que permite hacer consultas y obtener información relacionada de forma eficiente.
