@@ -2,9 +2,9 @@ Esta base de datos tiene como objetivo almacenar información relacionada con us
 
 La tabla Usuarios tiene los campos id (identificador único), nombreEmpresa (nombre que tiene la empresa, en el caso de que el usuario sea una empresa), nombre, apellidos, correo (único), teléfono (único), password y esEmpresa (booleano que indica si el usuario es una empresa o no).
 
-La tabla Anuncios tiene los campos id (identificador único), idUsu (clave foránea que referencia al usuario que creó el anuncio), tipo (nos indicara que funcion tiene la empresa), dirección (es la dirección que los usuarios veran en el anuncio) y imagen (el nombre del archivo que tendra la imagen guardada en el servidor).
+La tabla Anuncios tiene los campos id (identificador único), idUsu (clave foránea que referencia al usuario que ha creado el anuncio), tipo (nos indica que función tiene la empresa), dirección (es la dirección que los usuarios ven en el anuncio) e imagen (el nombre del archivo que tiene la imagen guardada en el servidor).
 
-La tabla Citas tiene los campos id (identificador único), idUsu (clave foránea que referencia al usuario que ha reservado una cita), idAnuncio (clave foránea que referencia al anuncio que tiene una empresa para efectuar el servicio), idServicio (clave foránea que referencia al servicio que el usuario escogio para su cita), fecha (fecha que tiene reservada el usuario con la empresa).
+La tabla Citas tiene los campos id (identificador único), idUsu (clave foránea que referencia al usuario que ha reservado una cita), idAnuncio (clave foránea que referencia al anuncio que tiene una empresa, escogido por el usuario para su cita), idServicio (clave foránea que referencia al servicio que el usuario ha escogido para su cita), fecha (fecha que tiene reservada el usuario con la empresa).
 
 La tabla Servicios tiene los campos id (identificador único), idAnuncio (clave foránea que referencia al anuncio al que pertenece el servicio), nombre, duración y precio.
 
